@@ -5,11 +5,11 @@
   "author": "isuh & co",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/sumeethibare/network-status.git"
+    "url": "git+https://github.com/sumeethibare/netbeacon.git"
   },
-  "homepage": "https://github.com/sumeethibare/network-status#readme",
+  "homepage": "https://github.com/sumeethibare/netbeacon#readme",
   "bugs": {
-    "url": "https://github.com/sumeethibare/network-status/issues"
+    "url": "https://github.com/sumeethibare/netbeacon/issues"
   },
   "type": "module",
   "sideEffects": false,
