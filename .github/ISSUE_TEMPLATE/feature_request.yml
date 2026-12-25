@@ -1,0 +1,45 @@
+name: Feature Request
+description: Suggest a focused improvement or feature for netbeacon.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        `netbeacon` aims to stay small, honest about connectivity semantics, SSR-safe, and dependency-free.
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or use case
+      description: What problem are you trying to solve?
+      placeholder: Describe the scenario where the current API falls short.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+      description: Describe the API or behavior you'd like to see.
+      placeholder: Include example usage if helpful.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Have you tried a workaround or alternative design?
+
+  - type: checkboxes
+    id: principles
+    attributes:
+      label: Design alignment
+      options:
+        - label: Compatible with zero runtime dependencies
+          required: false
+        - label: Does not introduce hard-coded third-party network requests
+          required: false
+        - label: Preserves SSR and React hydration safety
+          required: false
