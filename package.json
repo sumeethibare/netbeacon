@@ -1,6 +1,6 @@
 {
   "name": "netbeacon",
-  "version": "0.1.0-beta.0",
+  "version": "0.1.0-beta.1",
   "description": "Know when the browser reports connectivity changes, and optionally verify whether your service is reachable.",
   "author": "isuh & co",
   "repository": {
